@@ -22,6 +22,7 @@ import { useStore, CITIES, type City } from '@/lib/store'
 const NAV_ITEMS = [
   { to: '/', label: 'Now Showing', end: true },
   { to: '/bookings', label: 'My Bookings', end: false },
+  { to: '/automation', label: 'Automation Data', end: false },
 ] as const
 
 function useThemeEffect() {

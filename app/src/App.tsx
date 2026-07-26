@@ -9,6 +9,7 @@ import SeatSelection from '@/routes/SeatSelection'
 import Checkout from '@/routes/Checkout'
 import Confirmation from '@/routes/Confirmation'
 import MyBookings from '@/routes/MyBookings'
+import AutomationData from '@/routes/AutomationData'
 import NotFound from '@/routes/NotFound'
 
 // BrowserRouter (clean URLs, no #). The mount path is never hardcoded here — the engine
@@ -33,6 +34,7 @@ export default function App() {
         <Route path="/checkout" element={<AppShell><Checkout /></AppShell>} />
         <Route path="/ticket/:bookingRef" element={<AppShell><Confirmation /></AppShell>} />
         <Route path="/bookings" element={<AppShell><MyBookings /></AppShell>} />
+        <Route path="/automation" element={<AppShell><AutomationData /></AppShell>} />
         <Route path="*" element={<AppShell><NotFound /></AppShell>} />
       </Routes>
     </BrowserRouter>
